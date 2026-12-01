@@ -22,7 +22,7 @@ Este guia adapta o **Desafio 2 — Estatística com Python (`pandas` e insights 
    - Carregue `vagas.csv` e `movimentacoes.csv`, confira tipos com `df.info()` e valide se todos os `vaga_id` de `movimentacoes` existem em `vagas`.
    - Investigue os valores ausentes em `data_hora_saida`. O que esses registros representam no negócio e qual é o `valor_pago` deles? Explique o que aconteceria com a média de `valor_pago` se você não os filtrasse antes do cálculo.
 2. **Análise Estatística (Tendência Central + Dispersão):**
-   - Converta `data_hora_entrada` e `data_hora_saida` para datetime e crie a coluna derivada `duracao_min` (apenas para movimentações concluídas).
+   - Converta `data_hora_entrada` e `data_hora_saida` para datetime e crie a coluna derivada `duracao_min` (apenas para movimentações concluídas). ---- aqui podemos usar IA
    - Calcule **média, mediana, moda, desvio padrão, variância e amplitude (mín/máx)** para:
      - `valor_pago` (geral vs. apenas movimentações finalizadas);
      - `duracao_min`;
